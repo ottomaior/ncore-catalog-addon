@@ -12,7 +12,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999993,
+"seeders": 999994,
 "background": "https://image.tmdb.org/t/p/w1280/5j9Qi7xHdGBWUP3ekm5QY69KU7K.jpg"
 },
 {
@@ -30,7 +30,7 @@
 "Zenei",
 "Romantikus"
 ],
-"seeders": 999984,
+"seeders": 999983,
 "background": "https://image.tmdb.org/t/p/w1280/iN8B4f36K9vrbW40EDsVOjdKQ13.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oYeuWBmtWcrA1L34yXWwIb9Snr9.png"
 },
@@ -48,7 +48,7 @@
 "Romantikus",
 "Vígjáték"
 ],
-"seeders": 999979,
+"seeders": 999977,
 "background": "https://image.tmdb.org/t/p/w1280/iNA964wOcIfJzOHeQRw1iZdc56z.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/seQuqPxPBwATGBr6D9FEiCvjB6p.png"
 },
@@ -84,9 +84,27 @@
 "Dráma",
 "Thriller"
 ],
-"seeders": 999955,
+"seeders": 999952,
 "background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
+},
+{
+"id": "tt38267641",
+"type": "movie",
+"name": "Magyar menyegző",
+"poster": "https://image.tmdb.org/t/p/w500/8Hl0D8P75eGa75GiMjRRPKD1UcS.jpg",
+"posterShape": "poster",
+"year": 2026,
+"description": "Két budapesti fiatalember, András és Péter a '70-es évek végén Budapestről Erdélybe utaznak, hogy részt vegyenek András unokatestvérének lakodalmán. Az erdélyi, kalotaszegi faluban életre szóló kalandba keverednek. A két fiatalnak azonban hamarosan olyan döntéseket kell meghoznia, amelyek következményei kiszámíthatatlanok.",
+"imdbRating": 5.2,
+"releaseInfo": "2026",
+"genres": [
+"Zenei",
+"Dráma"
+],
+"seeders": 999950,
+"background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
 },
 {
 "id": "tt34375721",
@@ -119,25 +137,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999936
-},
-{
-"id": "tt38267641",
-"type": "movie",
-"name": "Magyar menyegző",
-"poster": "https://image.tmdb.org/t/p/w500/8Hl0D8P75eGa75GiMjRRPKD1UcS.jpg",
-"posterShape": "poster",
-"year": 2026,
-"description": "Két budapesti fiatalember, András és Péter a '70-es évek végén Budapestről Erdélybe utaznak, hogy részt vegyenek András unokatestvérének lakodalmán. Az erdélyi, kalotaszegi faluban életre szóló kalandba keverednek. A két fiatalnak azonban hamarosan olyan döntéseket kell meghoznia, amelyek következményei kiszámíthatatlanok.",
-"imdbRating": 4.0,
-"releaseInfo": "2026",
-"genres": [
-"Zenei",
-"Dráma"
-],
-"seeders": 999935,
-"background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
+"seeders": 999930
 },
 {
 "id": "tt0131636",
@@ -171,7 +171,7 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999926,
+"seeders": 999924,
 "background": "https://image.tmdb.org/t/p/w1280/2tD6lbeSHx0sYDsu0BoS2d1qrbZ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/uBT5iQBvau6v6n8b6CI3IVB6gpA.png"
 },
@@ -190,7 +190,7 @@
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999915,
+"seeders": 999917,
 "background": "https://image.tmdb.org/t/p/w1280/hvIKsPloN4QxfHiJSBOSwh09FDQ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yHhPbyhngqDaJYcJIn26KaeIHc6.png"
 },
@@ -207,7 +207,23 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999882
+"seeders": 999869
+},
+{
+"id": "tt0121403",
+"type": "movie",
+"name": "Indul a bakterház",
+"poster": "https://image.tmdb.org/t/p/w500/8IeFElRh4MjdFIqhwNWVQXnSycG.jpg",
+"posterShape": "poster",
+"year": 1980,
+"description": "Nehéz az élet a tanyavilágban. Regős Bendegúz, az égetni valóan rossz csemete sokat tudna róla mesélni. Gyerekkorában sokféle dolgot tartottak felőle: hogy csodagyerek, meg, hogy akasztották volna fel kétnapos korában. Most az anyja elszegődteti a bakterházba. A kisfiú szenved a pénzéhes lókupec, a lusta bakter, a fukar paraszt, de legfőképpen a Büdös Banya miatt.",
+"imdbRating": 7.7,
+"releaseInfo": "1980",
+"genres": [
+"Vígjáték"
+],
+"seeders": 999851,
+"background": "https://image.tmdb.org/t/p/w1280/57cCXtmKTR9FnC3Eyqxkdg6vkW.jpg"
 },
 {
 "id": "tt0142632",
@@ -224,24 +240,25 @@
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999855,
+"seeders": 999847,
 "background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
 },
 {
-"id": "tt0121403",
+"id": "tt0065067",
 "type": "movie",
-"name": "Indul a bakterház",
-"poster": "https://image.tmdb.org/t/p/w500/8IeFElRh4MjdFIqhwNWVQXnSycG.jpg",
+"name": "A tanú",
+"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
 "posterShape": "poster",
-"year": 1980,
-"description": "Nehéz az élet a tanyavilágban. Regős Bendegúz, az égetni valóan rossz csemete sokat tudna róla mesélni. Gyerekkorában sokféle dolgot tartottak felőle: hogy csodagyerek, meg, hogy akasztották volna fel kétnapos korában. Most az anyja elszegődteti a bakterházba. A kisfiú szenved a pénzéhes lókupec, a lusta bakter, a fukar paraszt, de legfőképpen a Büdös Banya miatt.",
-"imdbRating": 7.7,
-"releaseInfo": "1980",
+"year": 1979,
+"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
+"imdbRating": 8.2,
+"releaseInfo": "1979",
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999850,
-"background": "https://image.tmdb.org/t/p/w1280/57cCXtmKTR9FnC3Eyqxkdg6vkW.jpg"
+"seeders": 999844,
+"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
 },
 {
 "id": "tt38508942",
@@ -276,23 +293,6 @@
 "seeders": 999838,
 "background": "https://image.tmdb.org/t/p/w1280/o30iuvWcb09UtxW5gDIPVhYkdb7.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/4TaQ2Sy4sWvHK7lwdhh0lbQ5IML.png"
-},
-{
-"id": "tt0065067",
-"type": "movie",
-"name": "A tanú",
-"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
-"posterShape": "poster",
-"year": 1979,
-"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
-"imdbRating": 8.2,
-"releaseInfo": "1979",
-"genres": [
-"Vígjáték"
-],
-"seeders": 999833,
-"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
 },
 {
 "id": "tt0084315",
@@ -400,7 +400,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999805,
+"seeders": 999790,
 "background": "https://image.tmdb.org/t/p/w1280/l4eO0DmXdoMLFRUO3Xhro39dxTd.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/9urzFBzYsyFqDAzEBJDDpKiK4M5.png"
 },
