@@ -1,5 +1,90 @@
 [
   {
+    "id": "tt35820129",
+    "type": "movie",
+    "name": "A karácsony hadművelet",
+    "poster": "https://image.tmdb.org/t/p/w500/fsnPcz4qRoTwat4lPFa8s7Ze4Gn.jpg",
+    "posterShape": "poster",
+    "year": 2025,
+    "description": "Egy alulmaradt manó, akit az ünnepek iránti rendíthetetlen szenvedélye vezérel, az Északi-sark egyetlen reményévé válik, hogy megmentse a karácsonyt egy bosszúszomjas hackertől.",
+    "imdbRating": 5.2,
+    "releaseInfo": "2025",
+    "genres": [
+      "Animációs",
+      "Családi",
+      "Kaland"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/4AX0SJKG1aA2PMaixK6mOoOKEfx.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/nzXWdGcx3Itt3Z8Um1vrtIYAc1o.png"
+  },
+  {
+    "id": "tt39107065",
+    "type": "movie",
+    "name": "Az őrült feminista csajom",
+    "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Hét év után visszatér a volt szerelme, immár bocsánatkérés nélküli feministaként, és frontálisan összecsapnak egymással – anélkül, hogy akár a „szerelmet”, akár a jogokat feláldoznák.",
+    "imdbRating": null,
+    "releaseInfo": "2026",
+    "genres": [
+      "Romantikus",
+      "Vígjáték"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/7k3bwArupn0jdEpWETdJexxs21H.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/3ogT3qTvaWmUWWkcoti3DBmNe7l.png"
+  },
+  {
+    "id": "tt39370903",
+    "type": "movie",
+    "name": "Titkok",
+    "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Parni egyedülálló anya, aki minden erejével azon dolgozik, hogy lányának, Riskának jobb és biztonságosabb életet teremtsen. Amikor azonban sötét, erőszakkal terhelt múltja újra utoléri, mindaz, amit felépített, veszélybe kerül: Parni kénytelen szembenézni régi titkaival, miközben azért küzd, hogy megvédje a gyermekét és megőrizze a jövőt, amelyért annyit áldozott.",
+    "imdbRating": 7.0,
+    "releaseInfo": "2026",
+    "genres": [
+      "Thriller",
+      "Dráma"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/xyF4bvP9xgYaixdW8wtAsUf1Y9Y.png"
+  },
+  {
+    "id": "tt23644354",
+    "type": "movie",
+    "name": "A pálmafák mögött",
+    "poster": "https://image.tmdb.org/t/p/w500/47k5xBtbReL4lZKBNDUbT0hHWJa.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "A marokkói Marrákesben példás életet élő Mehdi és új barátnője, Selma harmóniáját felborítja egy fiatal francia nő, Marie felbukkanása, ami egy sötét és veszélyes szerelmi háromszöghöz vezet.",
+    "imdbRating": 5.8,
+    "releaseInfo": "2026",
+    "genres": [
+      "Dráma",
+      "Romantikus"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/arA4ecprfdAYslXIBheiAOPm8ha.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/9NwMNTzIrP794aSmIfWkDrzoC3w.png"
+  },
+  {
+    "id": "tt39298331",
+    "type": "movie",
+    "name": "Kaotikus óda az anyasághoz",
+    "poster": "https://image.tmdb.org/t/p/w500/pgUcGM28iISMdtkXHhbadQxB2SV.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "A gyász csupán a kezdet egy olyan bizarr világban, ahol az emberek szó szerint felrobbannak, ha elhatalmasodnak rajtuk az érzelmek. A különös események közepette egy veszteségtől sújtott férfi, a barátja és az édesanyja együtt sodródnak végig a falusi élet abszurd és kiszámíthatatlan forgatagán.",
+    "imdbRating": null,
+    "releaseInfo": "2026",
+    "genres": [
+      "Dráma",
+      "Sci-Fi"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/s2JFw1izrxbEAMJw46KK4z43aNt.jpg"
+  },
+  {
     "id": "tt16995302",
     "type": "movie",
     "name": "Zsákos",
@@ -7,34 +92,34 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Amikor egy bosszút forraló manó ellopja a Mikulás híres piros zsákját, hirtelen veszélybe kerül a karácsony. Vészesen közeleg az év legfontosabb éjszakája, ezért a Mikulás felbérel egy tolvajt a virgácslistáról, aki gyorsan összeverbuvál egy simlis alakokból álló bandát. A manók és a rénszarvasok segítségével életük legfurcsább rablására készülnek.",
-    "imdbRating": 5.3,
+    "imdbRating": 5.9,
     "releaseInfo": "2026",
     "genres": [
-      "Fantasy",
-      "Vígjáték",
       "Családi",
-      "Akció"
+      "Vígjáték",
+      "Akció",
+      "Fantasy"
     ],
-    "background": "https://image.tmdb.org/t/p/w1280/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/o9IQ9TfWNXAVyUc3wLnzymSv2ia.png"
   },
   {
     "id": "tt34691287",
     "type": "movie",
-    "name": "In a Holidaze",
-    "poster": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+    "name": "Karácsonyi kábulat",
+    "poster": "https://image.tmdb.org/t/p/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "Magyar HD film – nCore legfrissebb feltöltés (összes).",
-    "imdbRating": null,
+    "description": "A karácsonyi időhurokban ragadt Mae újra és újra átesik a családi vakáción, és szerelmet kell vallania régi választottjának, hogy rátaláljon a jövőre, amelyre mindig vágyott.",
+    "imdbRating": 7.5,
     "releaseInfo": "2026",
     "genres": [
-      "Sci-Fi",
       "Romantikus",
-      "Vígjáték"
+      "Vígjáték",
+      "Fantasy"
     ],
-    "background": "https://image.tmdb.org/t/p/w1280/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/4Iko15XeFnsCqFEY1Lq9jQKTnJd.png"
+    "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/1TdKYIIhWWbPf12u5RdLmWZdHRu.png"
   },
   {
     "id": "tt36583977",
@@ -43,13 +128,15 @@
     "poster": "https://image.tmdb.org/t/p/w500/eHSYIs7jKIuZpGavxtiUCwdvfG9.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "Jo és Raissa a Nakali nevű, elfeledett sziget különös világában rekednek. Rájönnek, hogy az egyetlen út hazafelé talán egy egész életnyi emlék és érzelem feláldozását követeli.  (Csillag Lajos)",
+    "description": "Jo és Raissa a Nakali nevű, elfeledett sziget különös világában rekednek. Rájönnek, hogy az egyetlen út hazafelé talán egy egész életnyi emlék és érzelem feláldozását követeli.",
     "imdbRating": 8.0,
     "releaseInfo": "2026",
     "genres": [
       "Animációs",
       "Fantasy",
-      "Kaland"
+      "Kaland",
+      "Családi",
+      "Vígjáték"
     ],
     "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/qZN6WALnSjuYU8xFNfKImLsQSsG.png"
@@ -96,7 +183,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Jay Gardiner búvárkodni indul Kalifornia középső partvidékénél, hogy megkeresse nemrég odaveszett apja maradványait, ám egy tekintélyes méretű nagy ámbráscet lenyeli őt. Jay egy órára elegendő oxigénnel az állat gyomrában szép lassan rájön, hogy apja kemény leckéi jelenthetik menekülése kulcsát.",
-    "imdbRating": 7.0,
+    "imdbRating": 7.1,
     "releaseInfo": "2026",
     "genres": [
       "Thriller"
@@ -112,7 +199,7 @@
     "posterShape": "poster",
     "year": 2025,
     "description": "Magyar HD film – nCore legfrissebb feltöltés (összes).",
-    "imdbRating": 8.5,
+    "imdbRating": 8.0,
     "releaseInfo": "2025",
     "genres": [
       "Dokumentum"
@@ -128,7 +215,7 @@
     "posterShape": "poster",
     "year": 2025,
     "description": "Miközben városi háború dúl körülöttük, Elder és várandós párja, Daiane a túlélésért küzd, hogy biztonságban világra hozhassák első gyermeküket.",
-    "imdbRating": 8.3,
+    "imdbRating": 7.6,
     "releaseInfo": "2025",
     "genres": [
       "Dráma",
@@ -160,7 +247,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/cpQ4VxBJO7vGV3IUdKzSNf4tH9V.jpg",
     "posterShape": "poster",
     "year": 2025,
-    "description": "Miután egy balul sikerült megbízás elől elmenekült az Egyesült Királyságból, egy peches bérgyilkos kénytelen vigyázni új bűnöző főnöke fiára, és megtanítani neki, hogyan váljon férfivá.",
+    "description": "Egy balszerencsés bérgyilkos kénytelen elmenekülni Nagy-Britanniából, miután az egyik megbízása balul sül el. Új otthonában azonban hamarosan egy merőben szokatlan feladatot kap: az új alvilági főnöke rábízza a fiát, hogy vigyázzon rá, és faragjon belőle igazi férfit.",
     "imdbRating": 6.4,
     "releaseInfo": "2025",
     "genres": [
@@ -179,7 +266,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "1993-ban a külön utakon járó harcosok, Ryu és Ken Masters ismét küzdelembe keverednek, amikor a titokzatos Chun-Li beszervezi őket a következő World Warrior Tournamentre, egy brutális összecsapásra. De a háttérben egy halálos összeesküvés húzódik, amely arra kényszeríti őket, hogy szembenézzenek egymással és múltjuk démonaival.",
-    "imdbRating": 6.4,
+    "imdbRating": 6.5,
     "releaseInfo": "2026",
     "genres": [
       "Akció",
@@ -191,7 +278,7 @@
   {
     "id": "tt36558094",
     "type": "movie",
-    "name": "White Snail",
+    "name": "Fehér csiga",
     "poster": "https://image.tmdb.org/t/p/w500/83rYcR2iGAiYIvGrn67OmitMABw.jpg",
     "posterShape": "poster",
     "year": 2026,
@@ -212,7 +299,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Táltos, a világ leggyorsabb rénszarvasa, egy vándorcirkuszban él a perzselő nap alatt, és a mesékből ismert, hideg, havas Északi-sarkra vágyik. Egy viharos éjjel vakmerően megszökik, és a szívét követve fergeteges kalandba kezd, amely örökre megváltoztatja a karácsonyt, és segít neki rájönni, mit is jelent az igazi otthon.",
-    "imdbRating": 7.0,
+    "imdbRating": 5.7,
     "releaseInfo": "2026",
     "genres": [
       "Animációs",
@@ -250,7 +337,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "A banda véletlenül otthon felejti Mickey egeret és Plutót karácsonykor. A párosnak meg kell védenie az ünnepi vacsorát a szőrös tolvajoktól, miközben Minnie és a barátai versenyt futnak az idővel, hogy hazaérjenek.",
-    "imdbRating": 8.6,
+    "imdbRating": 8.2,
     "releaseInfo": "2026",
     "genres": [
       "Animációs",
@@ -274,7 +361,7 @@
     "genres": [
       "Dráma"
     ],
-    "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/t5E0CvZwf65RpLU6pGPTz7nvG1y.png"
   },
   {
@@ -285,7 +372,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Magyar HD film – nCore legfrissebb feltöltés (összes).",
-    "imdbRating": 6.0,
+    "imdbRating": 6.2,
     "releaseInfo": "2026",
     "genres": [
       "Dokumentum",
@@ -316,7 +403,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/glgrPx0HlzdLzorYtk0zPYqIZzX.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "A morcos, de hatalmas szívű Duzzogi egy elhagyatott hajóroncsban él a tenger mélyén. Nyugodt mindennapjait csak egy dolog zavarja meg: Pip, a hiperaktív fiatal tengeri sárkány szeméttelepnek nézi otthonát és folyamatosan elcseni a holmijait. A közöttük kialakuló heves vita miatt mindkettejük otthona romokban hever. De nincs minden veszve! Egy látszólag lehetetlen küldetésre indulnak a mitikus Csillám után kutatva, hogy teljesítse egyikük kívánságát, mit sem sejtve, hogy valaki más is a nyomukban van.",
+    "description": "A morcos, de hatalmas szívű Duzzogi egy elhagyatott hajóroncsban él a tenger mélyén. Nyugodt mindennapjait csak egy dolog zavarja meg: Pip, a hiperaktív fiatal tengeri sárkány, aki szeméttelepnek nézi otthonát és folyamatosan elcseni a holmijait. A közöttük kialakuló heves vita miatt mindkettejük otthona romokban hever. De nincs minden veszve! Egy látszólag lehetetlen küldetésre indulnak a mitikus Csillám után kutatva, hogy teljesítse egyikük kívánságát - mit sem sejtve -, hogy valaki más is a nyomukban van.",
     "imdbRating": 7.2,
     "releaseInfo": "2026",
     "genres": [
@@ -420,7 +507,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Magyar HD film – nCore legfrissebb feltöltés (összes).",
-    "imdbRating": 6.6,
+    "imdbRating": 6.0,
     "releaseInfo": "2026",
     "genres": [
       "Dokumentum"
@@ -503,7 +590,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Két rivális könyvszerkesztő, Ryan Mitchell és Hannah Hendricks járatát törlik, így kénytelenek közösen kocsit bérelni, hogy eljussanak New Yorkba, ahol mindkettejüket olyan megállapodások várják, amelyek megmenthetik a karrierjüket. Az útjukat övező galibák és kisvárosi kitérők során az ünnepi hangulat átváltoztatja a versengésüket valami váratlanná.",
-    "imdbRating": 6.3,
+    "imdbRating": 6.2,
     "releaseInfo": "2026",
     "genres": [
       "Romantikus",
