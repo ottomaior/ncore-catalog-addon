@@ -12,7 +12,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999994,
+"seeders": 999992,
 "background": "https://image.tmdb.org/t/p/w1280/5j9Qi7xHdGBWUP3ekm5QY69KU7K.jpg"
 },
 {
@@ -23,14 +23,14 @@
 "posterShape": "poster",
 "year": 2024,
 "description": "Mi köti össze a múltat a jelennel? Természetesen a szerelem és a zene. De csak ha nagyon jó. Lili korunk tipikus lánya: magányos és igyekszik bebeszélni magának, hogy így jó neki. De egyszer a szülei lakásában talál egy régi levélcsomagot, amit az anyja - úgy látszik - egyáltalán nem akart megmutatni neki. Ő persze nem sokat habozik, olvasni kezd és megelevenedik előtte a múlt… A kilencvenes évek elejének egy felejthetetlen nyara, amikor három jó barátnő a Balatonnál vakációzik és közülük csak Eszter akar hűséges maradni az otthon hagyott, karót nyelt pasijához. Általában mérnöki pontossággal követett terveit kissé összekuszálja, hogy megismerkedik egy sráccal, aki laza, vicces és van még egy nagyon jó tulajdonsága: egy zenekarban játszik és esténként a szigligeti strandon lép fel a haverjaival.",
-"imdbRating": 7.7,
+"imdbRating": 7.6,
 "releaseInfo": "2024",
 "genres": [
 "Vígjáték",
 "Zenei",
 "Romantikus"
 ],
-"seeders": 999983,
+"seeders": 999985,
 "background": "https://image.tmdb.org/t/p/w1280/iN8B4f36K9vrbW40EDsVOjdKQ13.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oYeuWBmtWcrA1L34yXWwIb9Snr9.png"
 },
@@ -48,7 +48,7 @@
 "Romantikus",
 "Vígjáték"
 ],
-"seeders": 999977,
+"seeders": 999978,
 "background": "https://image.tmdb.org/t/p/w1280/iNA964wOcIfJzOHeQRw1iZdc56z.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/seQuqPxPBwATGBr6D9FEiCvjB6p.png"
 },
@@ -66,7 +66,7 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999964,
+"seeders": 999960,
 "background": "https://image.tmdb.org/t/p/w1280/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yLnP7hpXqrnTDfe78nvIaEdXrEZ.png"
 },
@@ -84,27 +84,9 @@
 "Dráma",
 "Thriller"
 ],
-"seeders": 999952,
+"seeders": 999950,
 "background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
-},
-{
-"id": "tt38267641",
-"type": "movie",
-"name": "Magyar menyegző",
-"poster": "https://image.tmdb.org/t/p/w500/8Hl0D8P75eGa75GiMjRRPKD1UcS.jpg",
-"posterShape": "poster",
-"year": 2026,
-"description": "Két budapesti fiatalember, András és Péter a '70-es évek végén Budapestről Erdélybe utaznak, hogy részt vegyenek András unokatestvérének lakodalmán. Az erdélyi, kalotaszegi faluban életre szóló kalandba keverednek. A két fiatalnak azonban hamarosan olyan döntéseket kell meghoznia, amelyek következményei kiszámíthatatlanok.",
-"imdbRating": 5.2,
-"releaseInfo": "2026",
-"genres": [
-"Zenei",
-"Dráma"
-],
-"seeders": 999950,
-"background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
 },
 {
 "id": "tt34375721",
@@ -137,7 +119,26 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999930
+"seeders": 999935,
+"logo": "https://image.tmdb.org/t/p/w500/1zM33v8qhxEDkbteZD9DrVnf7vk.png"
+},
+{
+"id": "tt38267641",
+"type": "movie",
+"name": "Magyar menyegző",
+"poster": "https://image.tmdb.org/t/p/w500/8Hl0D8P75eGa75GiMjRRPKD1UcS.jpg",
+"posterShape": "poster",
+"year": 2026,
+"description": "Két budapesti fiatalember, András és Péter a '70-es évek végén Budapestről Erdélybe utaznak, hogy részt vegyenek András unokatestvérének lakodalmán. Az erdélyi, kalotaszegi faluban életre szóló kalandba keverednek. A két fiatalnak azonban hamarosan olyan döntéseket kell meghoznia, amelyek következményei kiszámíthatatlanok.",
+"imdbRating": 5.2,
+"releaseInfo": "2026",
+"genres": [
+"Zenei",
+"Dráma"
+],
+"seeders": 999930,
+"background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
 },
 {
 "id": "tt0131636",
@@ -153,7 +154,7 @@
 "Animációs",
 "Családi"
 ],
-"seeders": 999929,
+"seeders": 999922,
 "background": "https://image.tmdb.org/t/p/w1280/mbs85hyOdv58hVnqjV491UAbOFl.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/8xVWvLYdj9z8c9lc1Xkj4K8BH9g.png"
 },
@@ -165,13 +166,13 @@
 "posterShape": "poster",
 "year": 2023,
 "description": "A láthatatlan gyilkos 1847-ben játszódik Bécsben. A szülészeti klinikán titokzatos járvány tombol, tizedeli a gyermekágyas nőket. Egy magyar orvos a hagyományos teóriákkal szembeszállva próbálja meg legyőzni a kórt. Semmelweis egy fiatal osztrák bába személyében talál társra, kapcsolatuk egyre romantikusabbá válik. A küzdelem azonban nemcsak a kór ellen zajlik: a vaskalapos vezetés mindent megtesz, hogy megvédje tekintélyét a megszállott magyar orvos felfedezésének következményeitől. A kórházban a harcot Semmelweis nyeri, az utcán pedig a progresszív erők. Hamarosan Bécsben és Pesten is kitör a forradalom, Semmelweis pedig elindul, hogy felfedezését hazájában is a szülő nők javára fordítsa.",
-"imdbRating": 7.8,
+"imdbRating": 7.9,
 "releaseInfo": "2023",
 "genres": [
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999924,
+"seeders": 999919,
 "background": "https://image.tmdb.org/t/p/w1280/2tD6lbeSHx0sYDsu0BoS2d1qrbZ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/uBT5iQBvau6v6n8b6CI3IVB6gpA.png"
 },
@@ -190,7 +191,7 @@
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999917,
+"seeders": 999911,
 "background": "https://image.tmdb.org/t/p/w1280/hvIKsPloN4QxfHiJSBOSwh09FDQ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yHhPbyhngqDaJYcJIn26KaeIHc6.png"
 },
@@ -202,12 +203,13 @@
 "posterShape": "poster",
 "year": 2006,
 "description": "Ha minden jól megy, a dolgok gyakran rosszra fordulnak. Az Üvegtigrisnél akkor is rosszra fordulnak, ha előtte se mentek jól. Lalit a büfést és simlis, félbűnöző vagy csak félkegyelmű barátait komoly veszély fenyegeti. Érzik, hogy itt az idő, cselekedni kell! De nem teszik, mert mindig közbejön valami.",
-"imdbRating": 6.7,
+"imdbRating": 6.8,
 "releaseInfo": "2006",
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999869
+"seeders": 999883,
+"logo": "https://image.tmdb.org/t/p/w500/pnDIrWAy3ZuzlSaEXBqLtRL2Z1N.png"
 },
 {
 "id": "tt0121403",
@@ -244,23 +246,6 @@
 "background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
 },
 {
-"id": "tt0065067",
-"type": "movie",
-"name": "A tanú",
-"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
-"posterShape": "poster",
-"year": 1979,
-"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
-"imdbRating": 8.2,
-"releaseInfo": "1979",
-"genres": [
-"Vígjáték"
-],
-"seeders": 999844,
-"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
-},
-{
 "id": "tt38508942",
 "type": "movie",
 "name": "Beléd estem",
@@ -293,6 +278,23 @@
 "seeders": 999838,
 "background": "https://image.tmdb.org/t/p/w1280/o30iuvWcb09UtxW5gDIPVhYkdb7.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/4TaQ2Sy4sWvHK7lwdhh0lbQ5IML.png"
+},
+{
+"id": "tt0065067",
+"type": "movie",
+"name": "A tanú",
+"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
+"posterShape": "poster",
+"year": 1979,
+"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
+"imdbRating": 8.2,
+"releaseInfo": "1979",
+"genres": [
+"Vígjáték"
+],
+"seeders": 999836,
+"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
 },
 {
 "id": "tt0084315",
@@ -333,26 +335,6 @@
 "logo": "https://image.tmdb.org/t/p/w500/p9QLCY8lyXXhWtkFb4hfrWJWldT.png"
 },
 {
-"id": "tt26678938",
-"type": "movie",
-"name": "Halál cukik",
-"poster": "https://image.tmdb.org/t/p/w500/aVXcj6vWR8FzC0R2RCVZxlsLDEb.jpg",
-"posterShape": "poster",
-"year": 2026,
-"description": "Az akciódús thrillerben öt balerina egy rangos táncversenyre tart. Amikor egy félreeső erdőben lerobban a buszuk, Devora Kasimer vészjósló út menti fogadójában keresnek menedéket, majd profi tánctudásukat fegyverként használva küzdenek a túlélésért.",
-"imdbRating": 6.8,
-"releaseInfo": "2026",
-"genres": [
-"Zenei",
-"Thriller",
-"Akció",
-"Horror"
-],
-"seeders": 999815,
-"background": "https://image.tmdb.org/t/p/w1280/z3bzhmC0CPikWeerUkLO73YvGrC.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/aXrAdxL0lGxFmbsinr28VOcvMU1.png"
-},
-{
 "id": "tt13652286",
 "type": "movie",
 "name": "Légi csapda",
@@ -379,12 +361,12 @@
 "posterShape": "poster",
 "year": 2025,
 "description": "A családi film főszereplője, Katinka még csak 12 éves, de már tudja, hogy író szeretne lenni, méghozzá híres író. Ebben a szomszédjában élő, épp alkotói válságban szenvedő írónő segít neki, némi kertészkedésért cserébe. Miközben Katinka írni tanul, felfedezi családjának történetét, megismeri önmagát és feldolgozza anyukája elvesztésének traumáját, míg azon veszi észre magát, hogy az életéből egy kalandokkal teli, izgalmas könyv lett.",
-"imdbRating": 7.5,
+"imdbRating": 7.4,
 "releaseInfo": "2025",
 "genres": [
 "Családi"
 ],
-"seeders": 999809,
+"seeders": 999798,
 "background": "https://image.tmdb.org/t/p/w1280/dMbTVD7ylqa9p7o0QN7bCoPZeGT.jpg"
 },
 {
@@ -557,7 +539,8 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999560
+"seeders": 999560,
+"logo": "https://image.tmdb.org/t/p/w500/uPhatULqdNdLnX7NdAtJQTvBka1.png"
 },
 {
 "id": "tt1224369",
