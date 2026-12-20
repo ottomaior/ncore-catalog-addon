@@ -12,7 +12,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999992,
+"seeders": 999994,
 "background": "https://image.tmdb.org/t/p/w1280/5j9Qi7xHdGBWUP3ekm5QY69KU7K.jpg"
 },
 {
@@ -30,7 +30,7 @@
 "Zenei",
 "Romantikus"
 ],
-"seeders": 999980,
+"seeders": 999985,
 "background": "https://image.tmdb.org/t/p/w1280/iN8B4f36K9vrbW40EDsVOjdKQ13.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oYeuWBmtWcrA1L34yXWwIb9Snr9.png"
 },
@@ -48,7 +48,7 @@
 "Romantikus",
 "Vígjáték"
 ],
-"seeders": 999975,
+"seeders": 999979,
 "background": "https://image.tmdb.org/t/p/w1280/iNA964wOcIfJzOHeQRw1iZdc56z.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/seQuqPxPBwATGBr6D9FEiCvjB6p.png"
 },
@@ -66,9 +66,27 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999961,
+"seeders": 999962,
 "background": "https://image.tmdb.org/t/p/w1280/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yLnP7hpXqrnTDfe78nvIaEdXrEZ.png"
+},
+{
+"id": "tt35303515",
+"type": "movie",
+"name": "Itt érzem magam otthon",
+"poster": "https://image.tmdb.org/t/p/w500/b0ldbmOJQgaqxK5ZSLhfH3VLf8Y.jpg",
+"posterShape": "poster",
+"year": 2026,
+"description": "Ritát egyik napról a másikra elrabolják. Az Árpád család lakásában tér magához, ahol azt állítják róla, hogy ő Szilvi, a család régen eltűnt lánya. Bár Rita biztos a saját identitásában, ha életben akar maradni ebben a groteszk és fojtogató közegben, kénytelen felvenni Szilvi szerepét.",
+"imdbRating": 7.2,
+"releaseInfo": "2026",
+"genres": [
+"Dráma",
+"Thriller"
+],
+"seeders": 999948,
+"background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
 },
 {
 "id": "tt34375721",
@@ -89,24 +107,6 @@
 "background": "https://image.tmdb.org/t/p/w1280/qVXQFsX0bORRZELh0kLoqlIPWyp.jpg"
 },
 {
-"id": "tt35303515",
-"type": "movie",
-"name": "Itt érzem magam otthon",
-"poster": "https://image.tmdb.org/t/p/w500/b0ldbmOJQgaqxK5ZSLhfH3VLf8Y.jpg",
-"posterShape": "poster",
-"year": 2026,
-"description": "Ritát egyik napról a másikra elrabolják. Az Árpád család lakásában tér magához, ahol azt állítják róla, hogy ő Szilvi, a család régen eltűnt lánya. Bár Rita biztos a saját identitásában, ha életben akar maradni ebben a groteszk és fojtogató közegben, kénytelen felvenni Szilvi szerepét.",
-"imdbRating": 7.2,
-"releaseInfo": "2026",
-"genres": [
-"Dráma",
-"Thriller"
-],
-"seeders": 999946,
-"background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
-},
-{
 "id": "tt0257290",
 "type": "movie",
 "name": "Üvegtigris",
@@ -119,8 +119,26 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999927,
+"seeders": 999934,
 "logo": "https://image.tmdb.org/t/p/w500/1zM33v8qhxEDkbteZD9DrVnf7vk.png"
+},
+{
+"id": "tt0131636",
+"type": "movie",
+"name": "Vuk",
+"poster": "https://image.tmdb.org/t/p/w500/sgZFOXE0Chi4NcfsmxZ3E6fjAOF.jpg",
+"posterShape": "poster",
+"year": 1981,
+"description": "A rókacsaládban \"gyermekáldás\" van. Mind életrevaló, de egy különösen csintalan. A szülők úgy vélik, nagyapjára ütött és ezért a Vuk nevet adják neki. Amikor árván marad, nagybátyja, a híres Karak veszi pártfogásába. Befogadja barlangjába és vadászni tanítja. Vuk ügyes tanítványnak bizonyul, és Karak legnagyobb örömére ügyes, bátor rókává fejlődik. Okosságát bizonyítja akkor is, amikor a rókalányt kiszabadítja a vadász fogságából. Egy hajtóvadászat során Karak feláldozza életét a fiatalok megmentéséért. Vuk és Iny családot alapítanak, majd sok borsot törtek a vadász és kutyái orra alá.",
+"imdbRating": 7.6,
+"releaseInfo": "1981",
+"genres": [
+"Animációs",
+"Családi"
+],
+"seeders": 999926,
+"background": "https://image.tmdb.org/t/p/w1280/mbs85hyOdv58hVnqjV491UAbOFl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/8xVWvLYdj9z8c9lc1Xkj4K8BH9g.png"
 },
 {
 "id": "tt20672356",
@@ -136,7 +154,7 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999921,
+"seeders": 999925,
 "background": "https://image.tmdb.org/t/p/w1280/2tD6lbeSHx0sYDsu0BoS2d1qrbZ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/uBT5iQBvau6v6n8b6CI3IVB6gpA.png"
 },
@@ -155,27 +173,9 @@
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999918,
+"seeders": 999917,
 "background": "https://image.tmdb.org/t/p/w1280/hvIKsPloN4QxfHiJSBOSwh09FDQ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yHhPbyhngqDaJYcJIn26KaeIHc6.png"
-},
-{
-"id": "tt0131636",
-"type": "movie",
-"name": "Vuk",
-"poster": "https://image.tmdb.org/t/p/w500/sgZFOXE0Chi4NcfsmxZ3E6fjAOF.jpg",
-"posterShape": "poster",
-"year": 1981,
-"description": "A rókacsaládban \"gyermekáldás\" van. Mind életrevaló, de egy különösen csintalan. A szülők úgy vélik, nagyapjára ütött és ezért a Vuk nevet adják neki. Amikor árván marad, nagybátyja, a híres Karak veszi pártfogásába. Befogadja barlangjába és vadászni tanítja. Vuk ügyes tanítványnak bizonyul, és Karak legnagyobb örömére ügyes, bátor rókává fejlődik. Okosságát bizonyítja akkor is, amikor a rókalányt kiszabadítja a vadász fogságából. Egy hajtóvadászat során Karak feláldozza életét a fiatalok megmentéséért. Vuk és Iny családot alapítanak, majd sok borsot törtek a vadász és kutyái orra alá.",
-"imdbRating": 7.6,
-"releaseInfo": "1981",
-"genres": [
-"Animációs",
-"Családi"
-],
-"seeders": 999916,
-"background": "https://image.tmdb.org/t/p/w1280/mbs85hyOdv58hVnqjV491UAbOFl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/8xVWvLYdj9z8c9lc1Xkj4K8BH9g.png"
 },
 {
 "id": "tt38267641",
@@ -191,7 +191,7 @@
 "Zenei",
 "Dráma"
 ],
-"seeders": 999915,
+"seeders": 999901,
 "background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
 },
@@ -208,8 +208,24 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999867,
+"seeders": 999879,
 "logo": "https://image.tmdb.org/t/p/w500/pnDIrWAy3ZuzlSaEXBqLtRL2Z1N.png"
+},
+{
+"id": "tt0121403",
+"type": "movie",
+"name": "Indul a bakterház",
+"poster": "https://image.tmdb.org/t/p/w500/8IeFElRh4MjdFIqhwNWVQXnSycG.jpg",
+"posterShape": "poster",
+"year": 1980,
+"description": "Nehéz az élet a tanyavilágban. Regős Bendegúz, az égetni valóan rossz csemete sokat tudna róla mesélni. Gyerekkorában sokféle dolgot tartottak felőle: hogy csodagyerek, meg, hogy akasztották volna fel kétnapos korában. Most az anyja elszegődteti a bakterházba. A kisfiú szenved a pénzéhes lókupec, a lusta bakter, a fukar paraszt, de legfőképpen a Büdös Banya miatt.",
+"imdbRating": 7.7,
+"releaseInfo": "1980",
+"genres": [
+"Vígjáték"
+],
+"seeders": 999844,
+"background": "https://image.tmdb.org/t/p/w1280/57cCXtmKTR9FnC3Eyqxkdg6vkW.jpg"
 },
 {
 "id": "tt0142632",
@@ -226,25 +242,8 @@
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999845,
-"background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
-},
-{
-"id": "tt0065067",
-"type": "movie",
-"name": "A tanú",
-"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
-"posterShape": "poster",
-"year": 1979,
-"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
-"imdbRating": 8.2,
-"releaseInfo": "1979",
-"genres": [
-"Vígjáték"
-],
 "seeders": 999843,
-"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
+"background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
 },
 {
 "id": "tt38508942",
@@ -264,20 +263,21 @@
 "logo": "https://image.tmdb.org/t/p/w500/dpwvxKKi4abiWh51ImSvk0Av0G2.png"
 },
 {
-"id": "tt0121403",
+"id": "tt0065067",
 "type": "movie",
-"name": "Indul a bakterház",
-"poster": "https://image.tmdb.org/t/p/w500/8IeFElRh4MjdFIqhwNWVQXnSycG.jpg",
+"name": "A tanú",
+"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
 "posterShape": "poster",
-"year": 1980,
-"description": "Nehéz az élet a tanyavilágban. Regős Bendegúz, az égetni valóan rossz csemete sokat tudna róla mesélni. Gyerekkorában sokféle dolgot tartottak felőle: hogy csodagyerek, meg, hogy akasztották volna fel kétnapos korában. Most az anyja elszegődteti a bakterházba. A kisfiú szenved a pénzéhes lókupec, a lusta bakter, a fukar paraszt, de legfőképpen a Büdös Banya miatt.",
-"imdbRating": 7.7,
-"releaseInfo": "1980",
+"year": 1979,
+"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
+"imdbRating": 8.2,
+"releaseInfo": "1979",
 "genres": [
 "Vígjáték"
 ],
 "seeders": 999840,
-"background": "https://image.tmdb.org/t/p/w1280/57cCXtmKTR9FnC3Eyqxkdg6vkW.jpg"
+"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
 },
 {
 "id": "tt31065630",
