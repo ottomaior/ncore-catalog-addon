@@ -15,10 +15,10 @@
       "Bűnügyi",
       "Rejtély"
     ],
-    "seeders": 1277,
-    "leechers": 4,
+    "seeders": 1751,
+    "leechers": 15,
     "releases": 2,
-    "score": 381.885,
+    "score": 495.174,
     "uploaded_at": "2026-12-18",
     "background": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png"
@@ -39,10 +39,10 @@
       "Családi",
       "Animációs"
     ],
-    "seeders": 1630,
-    "leechers": 225,
+    "seeders": 2028,
+    "leechers": 299,
     "releases": 3,
-    "score": 304.658,
+    "score": 375.138,
     "uploaded_at": "2026-12-08",
     "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/uywJE19HcGSYYH4ecnlh6PzAVeT.png"
@@ -62,10 +62,10 @@
       "Sci-Fi",
       "Thriller"
     ],
-    "seeders": 782,
-    "leechers": 126,
+    "seeders": 1051,
+    "leechers": 161,
     "releases": 2,
-    "score": 283.082,
+    "score": 354.157,
     "uploaded_at": "2026-12-17",
     "background": "https://image.tmdb.org/t/p/w1280/3C01kAcKGR6FwsUUSOvJ8N82pqr.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/1vXWrwwWsWm19gVIrGhoCxZ1Br8.png"
@@ -85,10 +85,10 @@
       "Bűnügyi",
       "Thriller"
     ],
-    "seeders": 1307,
-    "leechers": 168,
+    "seeders": 1662,
+    "leechers": 222,
     "releases": 1,
-    "score": 239.741,
+    "score": 299.757,
     "uploaded_at": "2026-12-08",
     "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/ejHBeSPvpToKlIYnphY8Qt8uocv.png"
@@ -109,13 +109,36 @@
       "Akció",
       "Fantasy"
     ],
-    "seeders": 1729,
-    "leechers": 9,
+    "seeders": 2223,
+    "leechers": 10,
     "releases": 2,
-    "score": 202.971,
+    "score": 255.939,
     "uploaded_at": "2026-12-02",
     "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/o9IQ9TfWNXAVyUc3wLnzymSv2ia.png"
+  },
+  {
+    "id": "tt31349844",
+    "type": "movie",
+    "name": "Életfutár",
+    "poster": "https://image.tmdb.org/t/p/w500/mu7PgucDfnhbd8YFSOpO6IvdgxN.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Hank Malone-nak, a csúcskategóriás futárnak három órája van egy szerv szállítására. A cél, hogy megmentsen egy hétéves kislányt, akinek azonnali transzplantációra van szüksége. A látszólag egyszerű küldetés azonban gyorsan halálossá válik, mivel egy hírhedt bűnszövetkezet vezetője szintén igényt tart a szervre és nem hajlandó tágítani. Hanket Ben Bishop az orvosi futár is elkíséri az útra, akit Hank nem lát szívesen, mert így még érte is ő tartja a hátát.",
+    "imdbRating": 8.1,
+    "releaseInfo": "2026",
+    "genres": [
+      "Akció",
+      "Vígjáték",
+      "Thriller"
+    ],
+    "seeders": 1771,
+    "leechers": 221,
+    "releases": 2,
+    "score": 211.335,
+    "uploaded_at": "2026-11-25",
+    "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/gX1vr3dOFO5QyCWoaiLBrH4nmX9.png"
   },
   {
     "id": "tt2321555",
@@ -134,57 +157,13 @@
       "Családi",
       "Vígjáték"
     ],
-    "seeders": 406,
-    "leechers": 5,
+    "seeders": 557,
+    "leechers": 4,
     "releases": 1,
-    "score": 171.499,
+    "score": 210.019,
     "uploaded_at": "2026-12-20",
     "background": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/3mGWGexZubp0ypXXzvh098iVZea.png"
-  },
-  {
-    "id": "tt31349844",
-    "type": "movie",
-    "name": "Életfutár",
-    "poster": "https://image.tmdb.org/t/p/w500/mu7PgucDfnhbd8YFSOpO6IvdgxN.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Hank Malone-nak, a csúcskategóriás futárnak három órája van egy szerv szállítására. A cél, hogy megmentsen egy hétéves kislányt, akinek azonnali transzplantációra van szüksége. A látszólag egyszerű küldetés azonban gyorsan halálossá válik, mivel egy hírhedt bűnszövetkezet vezetője szintén igényt tart a szervre és nem hajlandó tágítani. Hanket Ben Bishop az orvosi futár is elkíséri az útra, akit Hank nem lát szívesen, mert így még érte is ő tartja a hátát.",
-    "imdbRating": 8.1,
-    "releaseInfo": "2026",
-    "genres": [
-      "Akció",
-      "Vígjáték",
-      "Thriller"
-    ],
-    "seeders": 1399,
-    "leechers": 165,
-    "releases": 2,
-    "score": 167.433,
-    "uploaded_at": "2026-11-25",
-    "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/gX1vr3dOFO5QyCWoaiLBrH4nmX9.png"
-  },
-  {
-    "id": "tt43720945",
-    "type": "movie",
-    "name": "Extázis Uncut",
-    "poster": "https://image.tmdb.org/t/p/w500/214gaVfQqWKZGMYARMhdevBZ6nl.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Az Extázis Uncut című film az album szellemiségét követve Berta Csongor addikcióval és traumáival való küzdelmét mutatja meg egy éteri terápiás ülés keretein belül.",
-    "imdbRating": 9.0,
-    "releaseInfo": "2026",
-    "genres": [
-      "Zenei",
-      "Dráma"
-    ],
-    "seeders": 786,
-    "leechers": 6,
-    "releases": 1,
-    "score": 148.334,
-    "uploaded_at": "2026-12-12",
-    "background": "https://image.tmdb.org/t/p/w1280/9NrkGUsHWp7cGgwY9gIBFFW3I7A.jpg"
   },
   {
     "id": "tt39111742",
@@ -200,11 +179,32 @@
       "Romantikus",
       "Dráma"
     ],
-    "seeders": 998,
-    "leechers": 129,
+    "seeders": 1335,
+    "leechers": 177,
     "releases": 1,
-    "score": 137.58,
+    "score": 181.965,
     "uploaded_at": "2026-11-30"
+  },
+  {
+    "id": "tt43720945",
+    "type": "movie",
+    "name": "Extázis Uncut",
+    "poster": "https://image.tmdb.org/t/p/w500/214gaVfQqWKZGMYARMhdevBZ6nl.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Az Extázis Uncut című film az album szellemiségét követve Berta Csongor addikcióval és traumáival való küzdelmét mutatja meg egy éteri terápiás ülés keretein belül.",
+    "imdbRating": 9.0,
+    "releaseInfo": "2026",
+    "genres": [
+      "Zenei",
+      "Dráma"
+    ],
+    "seeders": 981,
+    "leechers": 8,
+    "releases": 1,
+    "score": 178.973,
+    "uploaded_at": "2026-12-12",
+    "background": "https://image.tmdb.org/t/p/w1280/9NrkGUsHWp7cGgwY9gIBFFW3I7A.jpg"
   },
   {
     "id": "tt51000136",
@@ -214,40 +214,17 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Betlehem apró városa fölött különös, lehetetlenül ragyogó fény tűnik fel, amely távoli vidékeken is megdöbbenést kelt. Három király számára azonban a jel egy ősi prófécia beteljesülését hirdeti: új uralkodó született. A hatalmukat, életüket és a világ rendjét féltve mégis útnak indulnak, hogy hódolatukat fejezzék ki az újszülött király előtt. Hosszú és veszélyekkel teli útjuk végén nem azt találják, amire számítottak: a felfedezés nemcsak az ő életüket változtatja meg, hanem az egész világ sorsát is.",
-    "imdbRating": 7.1,
+    "imdbRating": 6.9,
     "releaseInfo": "2026",
     "genres": [
       "Dráma"
     ],
-    "seeders": 421,
-    "leechers": 6,
+    "seeders": 588,
+    "leechers": 2,
     "releases": 2,
-    "score": 128.639,
+    "score": 164.545,
     "uploaded_at": "2026-12-18",
     "background": "https://image.tmdb.org/t/p/w1280/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg"
-  },
-  {
-    "id": "tt38973703",
-    "type": "movie",
-    "name": "Más nevében",
-    "poster": "https://image.tmdb.org/t/p/w500/yqXYhSLH9G8ElnHPu78ZdGagKJK.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Karácsony reggelén egy férfi besétál a rendőrségre és bevallja, hogy több gyilkosságért felelős. A nyomozók hamarosan rájönnek, hogy a vallomás egy korábban lezártnak hitt, különös bűnüggyel is összefügg. Ahogy feltárulnak a részletek, egyre nehezebb különbséget tenni igazság és megtévesztés között.",
-    "imdbRating": 7.9,
-    "releaseInfo": "2026",
-    "genres": [
-      "Rejtély",
-      "Thriller",
-      "Bűnügyi"
-    ],
-    "seeders": 746,
-    "leechers": 1,
-    "releases": 2,
-    "score": 126.538,
-    "uploaded_at": "2026-12-11",
-    "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/hGE4ePHPNUHPJBtBusDB0q1tzyN.png"
   },
   {
     "id": "tt38238651",
@@ -264,13 +241,36 @@
       "Rejtély",
       "Thriller"
     ],
-    "seeders": 176,
-    "leechers": 24,
+    "seeders": 274,
+    "leechers": 31,
     "releases": 1,
-    "score": 124.357,
+    "score": 160.113,
     "uploaded_at": "2026-12-21",
     "background": "https://image.tmdb.org/t/p/w1280/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/9qP6mGX2nDKABVWjFxcZViZro12.png"
+  },
+  {
+    "id": "tt38973703",
+    "type": "movie",
+    "name": "Más nevében",
+    "poster": "https://image.tmdb.org/t/p/w500/yqXYhSLH9G8ElnHPu78ZdGagKJK.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Karácsony reggelén egy férfi besétál a rendőrségre és bevallja, hogy több gyilkosságért felelős. A nyomozók hamarosan rájönnek, hogy a vallomás egy korábban lezártnak hitt, különös bűnüggyel is összefügg. Ahogy feltárulnak a részletek, egyre nehezebb különbséget tenni igazság és megtévesztés között.",
+    "imdbRating": 7.9,
+    "releaseInfo": "2026",
+    "genres": [
+      "Rejtély",
+      "Thriller",
+      "Bűnügyi"
+    ],
+    "seeders": 960,
+    "leechers": 7,
+    "releases": 2,
+    "score": 159.808,
+    "uploaded_at": "2026-12-11",
+    "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hGE4ePHPNUHPJBtBusDB0q1tzyN.png"
   },
   {
     "id": "tt28535715",
@@ -285,10 +285,10 @@
     "genres": [
       "Thriller"
     ],
-    "seeders": 802,
-    "leechers": 125,
+    "seeders": 1046,
+    "leechers": 160,
     "releases": 1,
-    "score": 118.683,
+    "score": 151.464,
     "uploaded_at": "2026-12-01",
     "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/atPPNBvET1muYWZb2HT6Q6wkATO.png"
@@ -301,16 +301,16 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Klara egy mesterséges barát, akit a magányosság megelőzésére terveztek. Klarát egy anya és egy Josie nevű okos tini vásárolja meg, aki imádja új robottársát, de rejtélyes betegségben szenved. Klara megpróbálja megmenteni a szívfájdalomtól Josie-t és azokat, akik szeretik őt, eközben megtanulja az emberi szeretet erejét. (Szarka Károly)",
-    "imdbRating": 6.3,
+    "imdbRating": 6.4,
     "releaseInfo": "2026",
     "genres": [
       "Sci-Fi",
       "Dráma"
     ],
-    "seeders": 342,
-    "leechers": 59,
+    "seeders": 449,
+    "leechers": 77,
     "releases": 1,
-    "score": 116.956,
+    "score": 145.282,
     "uploaded_at": "2026-12-16",
     "background": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/s1KfGQygWpPZAkG2HgobBWSThso.png"
@@ -328,10 +328,10 @@
     "genres": [
       "Vígjáték"
     ],
-    "seeders": 678,
-    "leechers": 4,
+    "seeders": 843,
+    "leechers": 7,
     "releases": 2,
-    "score": 116.037,
+    "score": 140.598,
     "uploaded_at": "2026-12-11",
     "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png"
@@ -350,10 +350,10 @@
       "Horror",
       "Vígjáték"
     ],
-    "seeders": 313,
-    "leechers": 54,
+    "seeders": 389,
+    "leechers": 65,
     "releases": 1,
-    "score": 112.896,
+    "score": 131.347,
     "uploaded_at": "2026-12-17",
     "background": "https://image.tmdb.org/t/p/w1280/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/wt7japZY1SOwOwcOldepbfkskxS.png"
@@ -372,13 +372,57 @@
       "Vígjáték",
       "Dráma"
     ],
-    "seeders": 236,
-    "leechers": 42,
+    "seeders": 292,
+    "leechers": 55,
     "releases": 1,
-    "score": 95.683,
+    "score": 112.391,
     "uploaded_at": "2026-12-18",
     "background": "https://image.tmdb.org/t/p/w1280/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/m7Y8IIuqePujYxLu8yN6L0l4cIg.png"
+  },
+  {
+    "id": "tt38907741",
+    "type": "movie",
+    "name": "A gyermekágy fogságában",
+    "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Egy gyászoló, várandós özvegy meghívást kap elhunyt férje családjának birtokára, ám a rokonok érdeklődése a születendő gyermek iránt egyre nyugtalanítóbbá válik.",
+    "imdbRating": 5.7,
+    "releaseInfo": "2026",
+    "genres": [
+      "Thriller",
+      "Horror"
+    ],
+    "seeders": 186,
+    "leechers": 19,
+    "releases": 1,
+    "score": 102.546,
+    "uploaded_at": "2026-12-21",
+    "background": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/jYAwtOIZ8L6hwmcsErWMHk9aKYu.png"
+  },
+  {
+    "id": "tt32329539",
+    "type": "movie",
+    "name": "Halálos rajzás",
+    "poster": "https://image.tmdb.org/t/p/w500/hQhbsbtwT28VBh7b4cl9QfY954C.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "A Paradiso Palms lakópark lakói halálos póközönnel néznek szembe, miközben az egyetlen reményt a túlélésre a ház gondnoka jelentheti a számukra.",
+    "imdbRating": 5.9,
+    "releaseInfo": "2026",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "seeders": 474,
+    "leechers": 83,
+    "releases": 1,
+    "score": 96.821,
+    "uploaded_at": "2026-12-09",
+    "background": "https://image.tmdb.org/t/p/w1280/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/d17bx3lZCt088wyNODUgdjwMFBl.png"
   },
   {
     "id": "tt34890576",
@@ -395,78 +439,33 @@
       "Thriller",
       "Sci-Fi"
     ],
-    "seeders": 300,
-    "leechers": 42,
+    "seeders": 366,
+    "leechers": 50,
     "releases": 2,
-    "score": 80.746,
+    "score": 94.015,
     "uploaded_at": "2026-12-14",
     "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/fWSGlVw2ACaDA5d8rHwo5qXzlzv.png"
   },
   {
-    "id": "tt32329539",
+    "id": "tt30224625",
     "type": "movie",
-    "name": "Halálos rajzás",
-    "poster": "https://image.tmdb.org/t/p/w500/hQhbsbtwT28VBh7b4cl9QfY954C.jpg",
+    "name": "MACSKÁK A MÚZEUMBAN 2. – EGYIPTOM KINCSEI",
+    "poster": "https://image.tmdb.org/t/p/w500/ccmZ4ZVLWEOd8mvqRbBGTnuU6FT.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "A Paradiso Palms lakópark lakói halálos póközönnel néznek szembe, miközben az egyetlen reményt a túlélésre a ház gondnoka jelentheti a számukra.",
+    "description": "Még csupán két év telt el mióta hőseink megmentették a Mona Lisát, de Maurice, az egér alig várja, hogy újra bebizonyítsa ügyességét. Barátai, Vincent és Kleopátra immár két csintalan kiscica szülei, és izgatottan várják az újabb kalandokat. Maurice egy elhagyatott pincében turkálva egy ősi papiruszra bukkan, rajta egy térképpel az egyiptomi dzsinnhez vezető útról. A bökkenő, hogy a dzsinn ezer évente csak egy kívánságot teljesít, és minden szereplőnk mást szeretne. A kis csapat útnak indul Egyiptomba, és miközben új barátokat és ellenségeket szereznek, utazásuk során meglátogatják a fenséges piramisokat, leutaznak a Níluson egy hatalmas óceánjárón, és felfedezik Luxor titkos alagútjait is.",
     "imdbRating": 6.0,
     "releaseInfo": "2026",
     "genres": [
-      "Horror",
-      "Thriller"
+      "Animációs"
     ],
-    "seeders": 377,
-    "leechers": 56,
+    "seeders": 140,
+    "leechers": 28,
     "releases": 1,
-    "score": 76.014,
-    "uploaded_at": "2026-12-09",
-    "background": "https://image.tmdb.org/t/p/w1280/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/d17bx3lZCt088wyNODUgdjwMFBl.png"
-  },
-  {
-    "id": "tt38907741",
-    "type": "movie",
-    "name": "A gyermekágy fogságában",
-    "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Egy gyászoló, várandós özvegy meghívást kap elhunyt férje családjának birtokára, ám a rokonok érdeklődése a születendő gyermek iránt egyre nyugtalanítóbbá válik.",
-    "imdbRating": 5.7,
-    "releaseInfo": "2026",
-    "genres": [
-      "Thriller",
-      "Horror"
-    ],
-    "seeders": 125,
-    "leechers": 6,
-    "releases": 1,
-    "score": 72.381,
+    "score": 89.211,
     "uploaded_at": "2026-12-21",
-    "background": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/jYAwtOIZ8L6hwmcsErWMHk9aKYu.png"
-  },
-  {
-    "id": "tt9174288",
-    "type": "movie",
-    "name": "Jöhet a baba!",
-    "poster": "https://image.tmdb.org/t/p/w500/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Két legjobb barátnő, Emma és Phoebe úgy döntenek, hogy egyszerre esnek teherbe, hogy együtt vágjanak neki az anyaságnak, de barátságuk próbatétel elé kerül, amikor ez csak az egyiküknek sikerül.",
-    "imdbRating": 7.0,
-    "releaseInfo": "2026",
-    "genres": [
-      "Vígjáték"
-    ],
-    "seeders": 105,
-    "leechers": 14,
-    "releases": 1,
-    "score": 71.868,
-    "uploaded_at": "2026-12-21",
-    "background": "https://image.tmdb.org/t/p/w1280/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/qufTSgXGkxaCA86SgPxNclnkgVB.png"
+    "background": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg"
   },
   {
     "id": "tt35538033",
@@ -483,33 +482,13 @@
       "Sci-Fi",
       "Kaland"
     ],
-    "seeders": 308,
-    "leechers": 48,
+    "seeders": 394,
+    "leechers": 54,
     "releases": 2,
-    "score": 71.661,
+    "score": 86.182,
     "uploaded_at": "2026-12-12",
     "background": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/dqv121oOQT2fAsiMRekEQjxJKC.png"
-  },
-  {
-    "id": "tt30224625",
-    "type": "movie",
-    "name": "MACSKÁK A MÚZEUMBAN 2. – EGYIPTOM KINCSEI",
-    "poster": "https://image.tmdb.org/t/p/w500/ccmZ4ZVLWEOd8mvqRbBGTnuU6FT.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "Még csupán két év telt el mióta hőseink megmentették a Mona Lisát, de Maurice, az egér alig várja, hogy újra bebizonyítsa ügyességét. Barátai, Vincent és Kleopátra immár két csintalan kiscica szülei, és izgatottan várják az újabb kalandokat. Maurice egy elhagyatott pincében turkálva egy ősi papiruszra bukkan, rajta egy térképpel az egyiptomi dzsinnhez vezető útról. A bökkenő, hogy a dzsinn ezer évente csak egy kívánságot teljesít, és minden szereplőnk mást szeretne. A kis csapat útnak indul Egyiptomba, és miközben új barátokat és ellenségeket szereznek, utazásuk során meglátogatják a fenséges piramisokat, leutaznak a Níluson egy hatalmas óceánjárón, és felfedezik Luxor titkos alagútjait is.",
-    "imdbRating": 6.0,
-    "releaseInfo": "2026",
-    "genres": [
-      "Animációs"
-    ],
-    "seeders": 103,
-    "leechers": 16,
-    "releases": 1,
-    "score": 70.821,
-    "uploaded_at": "2026-12-21",
-    "background": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg"
   },
   {
     "id": "tt37534605",
@@ -524,32 +503,33 @@
     "genres": [
       "Horror"
     ],
-    "seeders": 256,
-    "leechers": 40,
+    "seeders": 328,
+    "leechers": 56,
     "releases": 1,
-    "score": 66.653,
+    "score": 84.015,
     "uploaded_at": "2026-12-13",
     "background": "https://image.tmdb.org/t/p/w1280/sNCYCavfuPSyoGOci3d65GCFXCO.jpg"
   },
   {
-    "id": "tt39379537",
+    "id": "tt9174288",
     "type": "movie",
-    "name": "Szörnyűséges szülinapot!",
-    "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+    "name": "Jöhet a baba!",
+    "poster": "https://image.tmdb.org/t/p/w500/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "Egy férj különleges születésnapi ünnepséggel próbálja megmenteni a házasságát felesége kedvéért. Ám ami tökéletes estének indul, hamar káoszba torkollik, amikor egy médium felbukkanása szétzúzza az ünnepi hangulatot, a vendégek pedig saját legmélyebb hazugságaik hálójába gabalyodnak - egy olyan házban, amely mintha önálló életet élne.",
-    "imdbRating": 4.8,
+    "description": "Két legjobb barátnő, Emma és Phoebe úgy döntenek, hogy egyszerre esnek teherbe, hogy együtt vágjanak neki az anyaságnak, de barátságuk próbatétel elé kerül, amikor ez csak az egyiküknek sikerül.",
+    "imdbRating": 7.0,
     "releaseInfo": "2026",
     "genres": [
       "Vígjáték"
     ],
-    "seeders": 202,
-    "leechers": 1,
-    "releases": 2,
-    "score": 60.637,
-    "uploaded_at": "2026-12-18",
-    "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg"
+    "seeders": 115,
+    "leechers": 26,
+    "releases": 1,
+    "score": 77.863,
+    "uploaded_at": "2026-12-21",
+    "background": "https://image.tmdb.org/t/p/w1280/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/qufTSgXGkxaCA86SgPxNclnkgVB.png"
   },
   {
     "id": "tt36586020",
@@ -564,13 +544,55 @@
     "genres": [
       "Horror"
     ],
-    "seeders": 375,
-    "leechers": 59,
+    "seeders": 487,
+    "leechers": 69,
     "releases": 1,
-    "score": 60.369,
+    "score": 75.061,
     "uploaded_at": "2026-12-03",
     "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/hYtPrvSGuanCkk8eR6IdTKKuSDS.png"
+  },
+  {
+    "id": "tt27419420",
+    "type": "movie",
+    "name": "Street Fighter",
+    "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "1993-ban a külön utakon járó harcosok, Ryu és Ken Masters ismét küzdelembe keverednek, amikor a titokzatos Chun-Li beszervezi őket a következő World Warrior Tournamentre, egy brutális összecsapásra. De a háttérben egy halálos összeesküvés húzódik, amely arra kényszeríti őket, hogy szembenézzenek egymással és múltjuk démonaival.",
+    "imdbRating": 6.5,
+    "releaseInfo": "2026",
+    "genres": [
+      "Akció",
+      "Fantasy"
+    ],
+    "seeders": 707,
+    "leechers": 2,
+    "releases": 1,
+    "score": 73.143,
+    "uploaded_at": "2026-11-28",
+    "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png"
+  },
+  {
+    "id": "tt39379537",
+    "type": "movie",
+    "name": "Szörnyűséges szülinapot!",
+    "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "Egy férj különleges születésnapi ünnepséggel próbálja megmenteni a házasságát felesége kedvéért. Ám ami tökéletes estének indul, hamar káoszba torkollik, amikor egy médium felbukkanása szétzúzza az ünnepi hangulatot, a vendégek pedig saját legmélyebb hazugságaik hálójába gabalyodnak - egy olyan házban, amely mintha önálló életet élne.",
+    "imdbRating": 5.1,
+    "releaseInfo": "2026",
+    "genres": [
+      "Vígjáték"
+    ],
+    "seeders": 250,
+    "leechers": 2,
+    "releases": 2,
+    "score": 70.632,
+    "uploaded_at": "2026-12-18",
+    "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg"
   },
   {
     "id": "tt22084616",
@@ -587,55 +609,35 @@
       "Akció",
       "Kaland"
     ],
-    "seeders": 462,
-    "leechers": 70,
+    "seeders": 578,
+    "leechers": 90,
     "releases": 2,
-    "score": 56.046,
+    "score": 69.645,
     "uploaded_at": "2026-11-24",
     "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/uyBPWlaDIS2SPnCt8FvvKSeUXY4.png"
   },
   {
-    "id": "tt27419420",
+    "id": "tt39396318",
     "type": "movie",
-    "name": "Street Fighter",
-    "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "name": "Örök fagy",
+    "poster": "https://image.tmdb.org/t/p/w500/xSNvZSBCfaLpkop2aZRZBhtrkpa.jpg",
     "posterShape": "poster",
     "year": 2026,
-    "description": "1993-ban a külön utakon járó harcosok, Ryu és Ken Masters ismét küzdelembe keverednek, amikor a titokzatos Chun-Li beszervezi őket a következő World Warrior Tournamentre, egy brutális összecsapásra. De a háttérben egy halálos összeesküvés húzódik, amely arra kényszeríti őket, hogy szembenézzenek egymással és múltjuk démonaival.",
-    "imdbRating": 6.6,
+    "description": "A történet Marcus Tell és Ann Wilding, a svéd rendőrség legvalószínűtlenebb párosának nyomozását követi, akik kénytelenek összefogni, amikor látszólag teljesen eltérő ügyeik ugyanarra a drámai következtetésre vezetnek: egy támadás készül a stockholmi Nobel-héten.",
+    "imdbRating": 6.5,
     "releaseInfo": "2026",
     "genres": [
       "Akció",
-      "Fantasy"
+      "Vígjáték"
     ],
-    "seeders": 529,
-    "leechers": 0,
-    "releases": 1,
-    "score": 55.272,
-    "uploaded_at": "2026-11-28",
-    "background": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png"
-  },
-  {
-    "id": "tt51227859",
-    "type": "movie",
-    "name": "Első kézből: A 2008-as Super Bowl",
-    "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "A dokumentumfilm a Super Bowl történetének egyik legnagyobb meglepetését idézi fel: a New York Giants 2008-as, váratlan győzelmét a veretlen New England Patriots ellen. A film a mérkőzés kulisszái mögé kalauzol, és a játékosok, valamint az edzők személyes visszaemlékezésein keresztül mutatja be a történelmi összecsapás feszültségét, fordulatait és emlékezetes pillanatait, köztük a legendás helmet catchet. Az Untold sorozat új epizódja a sporttörténelem egyik legnagyobb bravúrjának emberi és szakmai hátterét tárja fel.",
-    "imdbRating": null,
-    "releaseInfo": "2026",
-    "genres": [
-      "Dokumentum"
-    ],
-    "seeders": 105,
-    "leechers": 1,
+    "seeders": 396,
+    "leechers": 6,
     "releases": 2,
-    "score": 55.169,
-    "uploaded_at": "2026-12-21",
-    "background": "https://image.tmdb.org/t/p/w1280/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg"
+    "score": 63.608,
+    "uploaded_at": "2026-12-10",
+    "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/z8yMHT2K3bbh9TtgTL0te0aMT4L.png"
   },
   {
     "id": "tt32261958",
@@ -651,10 +653,10 @@
       "Rejtély",
       "Thriller"
     ],
-    "seeders": 219,
-    "leechers": 29,
+    "seeders": 259,
+    "leechers": 39,
     "releases": 2,
-    "score": 52.659,
+    "score": 61.801,
     "uploaded_at": "2026-12-13",
     "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/xk8hyep02bTtTmZo6sh2d6ke0u5.svg"
