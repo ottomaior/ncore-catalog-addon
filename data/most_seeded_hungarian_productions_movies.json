@@ -12,7 +12,7 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999994,
+"seeders": 999995,
 "background": "https://image.tmdb.org/t/p/w1280/5j9Qi7xHdGBWUP3ekm5QY69KU7K.jpg"
 },
 {
@@ -30,7 +30,7 @@
 "Zenei",
 "Romantikus"
 ],
-"seeders": 999985,
+"seeders": 999988,
 "background": "https://image.tmdb.org/t/p/w1280/iN8B4f36K9vrbW40EDsVOjdKQ13.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oYeuWBmtWcrA1L34yXWwIb9Snr9.png"
 },
@@ -48,7 +48,7 @@
 "Romantikus",
 "Vígjáték"
 ],
-"seeders": 999979,
+"seeders": 999976,
 "background": "https://image.tmdb.org/t/p/w1280/iNA964wOcIfJzOHeQRw1iZdc56z.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/seQuqPxPBwATGBr6D9FEiCvjB6p.png"
 },
@@ -66,27 +66,9 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999962,
+"seeders": 999958,
 "background": "https://image.tmdb.org/t/p/w1280/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yLnP7hpXqrnTDfe78nvIaEdXrEZ.png"
-},
-{
-"id": "tt35303515",
-"type": "movie",
-"name": "Itt érzem magam otthon",
-"poster": "https://image.tmdb.org/t/p/w500/b0ldbmOJQgaqxK5ZSLhfH3VLf8Y.jpg",
-"posterShape": "poster",
-"year": 2026,
-"description": "Ritát egyik napról a másikra elrabolják. Az Árpád család lakásában tér magához, ahol azt állítják róla, hogy ő Szilvi, a család régen eltűnt lánya. Bár Rita biztos a saját identitásában, ha életben akar maradni ebben a groteszk és fojtogató közegben, kénytelen felvenni Szilvi szerepét.",
-"imdbRating": 7.2,
-"releaseInfo": "2026",
-"genres": [
-"Dráma",
-"Thriller"
-],
-"seeders": 999948,
-"background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
 },
 {
 "id": "tt34375721",
@@ -107,6 +89,24 @@
 "background": "https://image.tmdb.org/t/p/w1280/qVXQFsX0bORRZELh0kLoqlIPWyp.jpg"
 },
 {
+"id": "tt35303515",
+"type": "movie",
+"name": "Itt érzem magam otthon",
+"poster": "https://image.tmdb.org/t/p/w500/b0ldbmOJQgaqxK5ZSLhfH3VLf8Y.jpg",
+"posterShape": "poster",
+"year": 2026,
+"description": "Ritát egyik napról a másikra elrabolják. Az Árpád család lakásában tér magához, ahol azt állítják róla, hogy ő Szilvi, a család régen eltűnt lánya. Bár Rita biztos a saját identitásában, ha életben akar maradni ebben a groteszk és fojtogató közegben, kénytelen felvenni Szilvi szerepét.",
+"imdbRating": 7.2,
+"releaseInfo": "2026",
+"genres": [
+"Dráma",
+"Thriller"
+],
+"seeders": 999942,
+"background": "https://image.tmdb.org/t/p/w1280/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/aTb0Kbh6vxDi5vjbKVSbIDQkt5o.png"
+},
+{
 "id": "tt0257290",
 "type": "movie",
 "name": "Üvegtigris",
@@ -119,26 +119,8 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999934,
+"seeders": 999931,
 "logo": "https://image.tmdb.org/t/p/w500/1zM33v8qhxEDkbteZD9DrVnf7vk.png"
-},
-{
-"id": "tt0131636",
-"type": "movie",
-"name": "Vuk",
-"poster": "https://image.tmdb.org/t/p/w500/sgZFOXE0Chi4NcfsmxZ3E6fjAOF.jpg",
-"posterShape": "poster",
-"year": 1981,
-"description": "A rókacsaládban \"gyermekáldás\" van. Mind életrevaló, de egy különösen csintalan. A szülők úgy vélik, nagyapjára ütött és ezért a Vuk nevet adják neki. Amikor árván marad, nagybátyja, a híres Karak veszi pártfogásába. Befogadja barlangjába és vadászni tanítja. Vuk ügyes tanítványnak bizonyul, és Karak legnagyobb örömére ügyes, bátor rókává fejlődik. Okosságát bizonyítja akkor is, amikor a rókalányt kiszabadítja a vadász fogságából. Egy hajtóvadászat során Karak feláldozza életét a fiatalok megmentéséért. Vuk és Iny családot alapítanak, majd sok borsot törtek a vadász és kutyái orra alá.",
-"imdbRating": 7.6,
-"releaseInfo": "1981",
-"genres": [
-"Animációs",
-"Családi"
-],
-"seeders": 999926,
-"background": "https://image.tmdb.org/t/p/w1280/mbs85hyOdv58hVnqjV491UAbOFl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/8xVWvLYdj9z8c9lc1Xkj4K8BH9g.png"
 },
 {
 "id": "tt20672356",
@@ -154,9 +136,27 @@
 "Történelmi",
 "Dráma"
 ],
-"seeders": 999925,
+"seeders": 999922,
 "background": "https://image.tmdb.org/t/p/w1280/2tD6lbeSHx0sYDsu0BoS2d1qrbZ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/uBT5iQBvau6v6n8b6CI3IVB6gpA.png"
+},
+{
+"id": "tt0131636",
+"type": "movie",
+"name": "Vuk",
+"poster": "https://image.tmdb.org/t/p/w500/sgZFOXE0Chi4NcfsmxZ3E6fjAOF.jpg",
+"posterShape": "poster",
+"year": 1981,
+"description": "A rókacsaládban \"gyermekáldás\" van. Mind életrevaló, de egy különösen csintalan. A szülők úgy vélik, nagyapjára ütött és ezért a Vuk nevet adják neki. Amikor árván marad, nagybátyja, a híres Karak veszi pártfogásába. Befogadja barlangjába és vadászni tanítja. Vuk ügyes tanítványnak bizonyul, és Karak legnagyobb örömére ügyes, bátor rókává fejlődik. Okosságát bizonyítja akkor is, amikor a rókalányt kiszabadítja a vadász fogságából. Egy hajtóvadászat során Karak feláldozza életét a fiatalok megmentéséért. Vuk és Iny családot alapítanak, majd sok borsot törtek a vadász és kutyái orra alá.",
+"imdbRating": 7.6,
+"releaseInfo": "1981",
+"genres": [
+"Animációs",
+"Családi"
+],
+"seeders": 999921,
+"background": "https://image.tmdb.org/t/p/w1280/mbs85hyOdv58hVnqjV491UAbOFl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/8xVWvLYdj9z8c9lc1Xkj4K8BH9g.png"
 },
 {
 "id": "tt0179955",
@@ -166,14 +166,14 @@
 "posterShape": "poster",
 "year": 1986,
 "description": "Az egerek sorsa megpecsételődött. Az X bolygón a vérszomjas macskák semmibe veszik a jogot, és az egértársadalom felszámolására törekednek. De megcsillan egy reménysugár, az egerek főtudósa feltalálja a megoldást. A titkos szolgálat azonnal aktiválja legjobb ügynökét, Grabovszkyt, hogy még időben célba jusson a tervrajz.",
-"imdbRating": 7.7,
+"imdbRating": 7.6,
 "releaseInfo": "1986",
 "genres": [
 "Animációs",
 "Kaland",
 "Vígjáték"
 ],
-"seeders": 999917,
+"seeders": 999918,
 "background": "https://image.tmdb.org/t/p/w1280/hvIKsPloN4QxfHiJSBOSwh09FDQ.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/yHhPbyhngqDaJYcJIn26KaeIHc6.png"
 },
@@ -191,7 +191,7 @@
 "Zenei",
 "Dráma"
 ],
-"seeders": 999901,
+"seeders": 999900,
 "background": "https://image.tmdb.org/t/p/w1280/jLvc6CYW5dLLtOGP0JhAIGDEY1F.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/oWFF5iAg4I09XJCR8vxttfZa0JJ.png"
 },
@@ -208,8 +208,26 @@
 "genres": [
 "Vígjáték"
 ],
-"seeders": 999879,
+"seeders": 999868,
 "logo": "https://image.tmdb.org/t/p/w500/pnDIrWAy3ZuzlSaEXBqLtRL2Z1N.png"
+},
+{
+"id": "tt0142632",
+"type": "movie",
+"name": "Lúdas Matyi",
+"poster": "https://image.tmdb.org/t/p/w500/AlmnfwBhlknPMW79iHonFfEXekJ.jpg",
+"posterShape": "poster",
+"year": 1977,
+"description": "Matyi, a parasztlegény és folyton legelésző, farktollait bőkezűen osztogató lúdja Döbrögi uraság erdejébe téved. Az uraság hajdúi Döbrögi prédájának ítélik a ludat, akit Matyi elkerget, hogy ne lőhessék le. Amikor törvényt követel, az uraság azonnal ítél: huszonöt botütést méret a fiúra. Matyi pedig megesküszik, hogy: háromszor veri ezt Kenden Lúdas Matyi vissza!",
+"imdbRating": 7.0,
+"releaseInfo": "1977",
+"genres": [
+"Animációs",
+"Kaland",
+"Vígjáték"
+],
+"seeders": 999846,
+"background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
 },
 {
 "id": "tt0121403",
@@ -226,24 +244,6 @@
 ],
 "seeders": 999844,
 "background": "https://image.tmdb.org/t/p/w1280/57cCXtmKTR9FnC3Eyqxkdg6vkW.jpg"
-},
-{
-"id": "tt0142632",
-"type": "movie",
-"name": "Lúdas Matyi",
-"poster": "https://image.tmdb.org/t/p/w500/AlmnfwBhlknPMW79iHonFfEXekJ.jpg",
-"posterShape": "poster",
-"year": 1977,
-"description": "Matyi, a parasztlegény és folyton legelésző, farktollait bőkezűen osztogató lúdja Döbrögi uraság erdejébe téved. Az uraság hajdúi Döbrögi prédájának ítélik a ludat, akit Matyi elkerget, hogy ne lőhessék le. Amikor törvényt követel, az uraság azonnal ítél: huszonöt botütést méret a fiúra. Matyi pedig megesküszik, hogy: háromszor veri ezt Kenden Lúdas Matyi vissza!",
-"imdbRating": 7.2,
-"releaseInfo": "1977",
-"genres": [
-"Animációs",
-"Kaland",
-"Vígjáték"
-],
-"seeders": 999843,
-"background": "https://image.tmdb.org/t/p/w1280/zybudGZitZg5X4xs8xQZrrQeoPo.jpg"
 },
 {
 "id": "tt38508942",
@@ -263,23 +263,6 @@
 "logo": "https://image.tmdb.org/t/p/w500/dpwvxKKi4abiWh51ImSvk0Av0G2.png"
 },
 {
-"id": "tt0065067",
-"type": "movie",
-"name": "A tanú",
-"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
-"posterShape": "poster",
-"year": 1979,
-"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
-"imdbRating": 8.2,
-"releaseInfo": "1979",
-"genres": [
-"Vígjáték"
-],
-"seeders": 999840,
-"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
-},
-{
 "id": "tt31065630",
 "type": "movie",
 "name": "Árva",
@@ -295,6 +278,41 @@
 "seeders": 999838,
 "background": "https://image.tmdb.org/t/p/w1280/o30iuvWcb09UtxW5gDIPVhYkdb7.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/4TaQ2Sy4sWvHK7lwdhh0lbQ5IML.png"
+},
+{
+"id": "tt37357756",
+"type": "movie",
+"name": "Szenvedélyes nők",
+"poster": "https://image.tmdb.org/t/p/w500/rQV3WscBSQGZZnvGLaDKTCda7yu.jpg",
+"posterShape": "poster",
+"year": 2025,
+"description": "A negyvenes Lilla párterapeutaként dolgozik, és egész életét a családjának szentelte. Ezért is éri váratlanul, amikor elhagyja a férje egy fiatal műkörmösért. Lilla lánya, Zsófi és az anyja, az egykor ismert színésznő, Vilma elhatározzák, hogy kirángatják a nőt a depresszióból és az önsajnálatból és ráveszik, hogy kezdjen el újra randizni. Lilla évtizedek óta nem volt szingli, így kezdetben ellenáll, és titokban még mindig abban reménykedik, hogy a férje visszatér hozzá. Ezért az anyja cselhez folyamodik, és elhívja a lányát és az unokáját a vidéki nyaralójukba, ahol bemutat neki egy sármos újságírót, aki Vilma önéletrajzi könyvét írja. A helyzetet bonyolítja, hogy Zsófi barátja is próbálja összehozni Lillát egy nagyszájú kollégájával, aki teljesen váratlanul toppan be és még jobban összekuszálja az eseményeket.",
+"imdbRating": 6.6,
+"releaseInfo": "2025",
+"genres": [
+"Romantikus",
+"Vígjáték"
+],
+"seeders": 999837,
+"background": "https://image.tmdb.org/t/p/w1280/sCxQewhPYEcZRqDMu1OoYDwX93C.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/u2v4zOctmyOG54IaqC26tm1hST4.png"
+},
+{
+"id": "tt0065067",
+"type": "movie",
+"name": "A tanú",
+"poster": "https://image.tmdb.org/t/p/w500/r7u3c4ZEyai4efogsO4xyjKyA9b.jpg",
+"posterShape": "poster",
+"year": 1979,
+"description": "Magyarország, 1950-es évek. Pelikán József, aki gátőrként dolgozik a Dunán, véletlenül találkozik Dániel Zoltánnal, régi barátjával, akit évekkel korábban megmentett a haláltól, és aki ma már befolyásos politikus.",
+"imdbRating": 8.2,
+"releaseInfo": "1979",
+"genres": [
+"Vígjáték"
+],
+"seeders": 999829,
+"background": "https://image.tmdb.org/t/p/w1280/dQLrjSyy64FyU8G1YKaDFA9mJEl.jpg",
+"logo": "https://image.tmdb.org/t/p/w500/r2n6P0aFu3kBV5mjoy7HH4tDE8A.png"
 },
 {
 "id": "tt0084315",
@@ -419,24 +437,6 @@
 "seeders": 999788,
 "background": "https://image.tmdb.org/t/p/w1280/1GHSXrewyioqQRKRCWCHOTbf0Ys.jpg",
 "logo": "https://image.tmdb.org/t/p/w500/wdoR9IONlaxUK0f8TCrMnqqF4YG.png"
-},
-{
-"id": "tt37357756",
-"type": "movie",
-"name": "Szenvedélyes nők",
-"poster": "https://image.tmdb.org/t/p/w500/rQV3WscBSQGZZnvGLaDKTCda7yu.jpg",
-"posterShape": "poster",
-"year": 2025,
-"description": "A negyvenes Lilla párterapeutaként dolgozik, és egész életét a családjának szentelte. Ezért is éri váratlanul, amikor elhagyja a férje egy fiatal műkörmösért. Lilla lánya, Zsófi és az anyja, az egykor ismert színésznő, Vilma elhatározzák, hogy kirángatják a nőt a depresszióból és az önsajnálatból és ráveszik, hogy kezdjen el újra randizni. Lilla évtizedek óta nem volt szingli, így kezdetben ellenáll, és titokban még mindig abban reménykedik, hogy a férje visszatér hozzá. Ezért az anyja cselhez folyamodik, és elhívja a lányát és az unokáját a vidéki nyaralójukba, ahol bemutat neki egy sármos újságírót, aki Vilma önéletrajzi könyvét írja. A helyzetet bonyolítja, hogy Zsófi barátja is próbálja összehozni Lillát egy nagyszájú kollégájával, aki teljesen váratlanul toppan be és még jobban összekuszálja az eseményeket.",
-"imdbRating": 6.4,
-"releaseInfo": "2025",
-"genres": [
-"Romantikus",
-"Vígjáték"
-],
-"seeders": 999787,
-"background": "https://image.tmdb.org/t/p/w1280/sCxQewhPYEcZRqDMu1OoYDwX93C.jpg",
-"logo": "https://image.tmdb.org/t/p/w500/u2v4zOctmyOG54IaqC26tm1hST4.png"
 },
 {
 "id": "tt3117504",
