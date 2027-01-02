@@ -1,8 +1,42 @@
 [
   {
+    "id": "tt36586020",
+    "type": "movie",
+    "name": "A másik mami",
+    "poster": "https://image.tmdb.org/t/p/w500/sZiHoxuQKW02qd1cUVYbbMFj41T.jpg",
+    "posterShape": "poster",
+    "year": 2026,
+    "description": "James Wan producertől, a modern horror egyik legnagyobb hatású alkotójától, és a Blumhouse Atomic Monstertől, a Backrooms – Hátsó szobák és a Megszállottság mögött álló stúdiótól, valamint a műfaj kiugróan tehetséges rendezőjétől, Rob Savage-től érkezik ez a félelmetes utazás egy fiatal lány, Bela egyre sötétebb világába. Bela ugyanis az otthonában kapcsolatba kerül egy baljós entitással, aki a megszólalásig hasonlít a saját anyjára…",
+    "imdbRating": 6.6,
+    "releaseInfo": "2026",
+    "genres": [
+      "Horror"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hYtPrvSGuanCkk8eR6IdTKKuSDS.png"
+  },
+  {
+    "id": "tt1312221",
+    "type": "movie",
+    "name": "Frankenstein",
+    "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+    "posterShape": "poster",
+    "year": 2025,
+    "description": "Az Oscar-díjas Guillermo del Toro újraértelmezi Mary Shelley klasszikus meséjét a briliáns tudósról és szörnyű ambícióinak szüleményéről.",
+    "imdbRating": 7.6,
+    "releaseInfo": "2025",
+    "genres": [
+      "Dráma",
+      "Fantasy",
+      "Horror"
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/rJI8oL0t0yY8qwyJcCulTkQIOsx.png"
+  },
+  {
     "id": "tt14173636",
     "type": "movie",
-    "name": "Meghívás.",
+    "name": "Meghívás",
     "poster": "https://image.tmdb.org/t/p/w500/nGMBd9k6V9hzfoHfLEmevz0dEvH.jpg",
     "posterShape": "poster",
     "year": 2026,
@@ -37,24 +71,6 @@
     "logo": "https://image.tmdb.org/t/p/w500/zdMjdqYGgG0EbiB5Kmb5WlwYy6.png"
   },
   {
-    "id": "tt1312221",
-    "type": "movie",
-    "name": "Frankenstein",
-    "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-    "posterShape": "poster",
-    "year": 2025,
-    "description": "Az Oscar-díjas Guillermo del Toro újraértelmezi Mary Shelley klasszikus meséjét a briliáns tudósról és szörnyű ambícióinak szüleményéről.",
-    "imdbRating": 7.6,
-    "releaseInfo": "2025",
-    "genres": [
-      "Dráma",
-      "Fantasy",
-      "Horror"
-    ],
-    "background": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/rJI8oL0t0yY8qwyJcCulTkQIOsx.png"
-  },
-  {
     "id": "tt33498897",
     "type": "movie",
     "name": "Undertone",
@@ -85,22 +101,6 @@
     ],
     "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/sURBdcWG2enxOLdzFnbrW8RUoip.png"
-  },
-  {
-    "id": "tt36586020",
-    "type": "movie",
-    "name": "A másik mami",
-    "poster": "https://image.tmdb.org/t/p/w500/sZiHoxuQKW02qd1cUVYbbMFj41T.jpg",
-    "posterShape": "poster",
-    "year": 2026,
-    "description": "James Wan producertől, a modern horror egyik legnagyobb hatású alkotójától, és a Blumhouse Atomic Monstertől, a Backrooms – Hátsó szobák és a Megszállottság mögött álló stúdiótól, valamint a műfaj kiugróan tehetséges rendezőjétől, Rob Savage-től érkezik ez a félelmetes utazás egy fiatal lány, Bela egyre sötétebb világába. Bela ugyanis az otthonában kapcsolatba kerül egy baljós entitással, aki a megszólalásig hasonlít a saját anyjára…",
-    "imdbRating": 6.6,
-    "releaseInfo": "2026",
-    "genres": [
-      "Horror"
-    ],
-    "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/hYtPrvSGuanCkk8eR6IdTKKuSDS.png"
   },
   {
     "id": "tt27419420",
@@ -144,7 +144,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "A film Georgia Oakley kosztümös romantikus drámája a szerelem és a lánytestvériség elbűvölő története. A Jane Austen ikonikus klasszikusából készült új adaptáció szellemes és átélhető hangvételben állítja középpontba az érzelmi kötelékeket, miközben a két nővér életét szerelmi és pénzügyi nehézségek alakítják. Elinor és Marianne Dashwoodnak el kell hagyniuk sussexi birtokukat és egy távoli rokonhoz költözve kell szembenézniük az új helyzet kihívásaival.",
-    "imdbRating": 7.1,
+    "imdbRating": 7.2,
     "releaseInfo": "2026",
     "genres": [
       "Dráma",
@@ -194,7 +194,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "A Dickens korabeli Londonban játszódó sötét hangulatú karácsonyi kísértettörténetben Ebenezer Scrooge, a megkeseredett és fösvény öregember természetfeletti utazásra kényszerül, amikor egykori üzlettársa, Jacob Marley szelleme, majd a múlt, a jelen és a jövő karácsonyának kísértetei szembesítik életének döntéseivel. Ahogy Scrooge végigjárja saját emlékeit, jelenének rideg következményeit és lehetséges jövőjét, választania kell, hogy továbbra is a kapzsiság és magány útján marad-e, vagy megragadja az utolsó esélyt a megváltásra.",
-    "imdbRating": 7.5,
+    "imdbRating": 7.4,
     "releaseInfo": "2026",
     "genres": [
       "Fantasy",
@@ -230,7 +230,7 @@
     "posterShape": "poster",
     "year": 2026,
     "description": "Henry „Fitz” Fitzgerald egykor különleges műveleti katonaként szolgált, ma pedig fegyvertervezőként dolgozik Wyoming vidéki közösségében. Fitzgerald nagy becsben tartja a közösséget - amelynek része - és amikor egy befolyásos vállalat - a Brownstone Group - jogi eszközökkel próbál földeket, vízjogokat megszerezni a helyiek rovására, Fitz nem hagyja szó nélkül az igazságtalanságot.",
-    "imdbRating": 7.4,
+    "imdbRating": 7.5,
     "releaseInfo": "2026",
     "genres": [
       "Akció",
